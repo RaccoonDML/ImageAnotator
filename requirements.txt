@@ -1,0 +1,9 @@
+PyQt5==5.15.9
+Pillow==10.0.0
+pyinstaller==6.3.0
+torch>=1.13.0
+torchvision>=0.14.0
+numpy>=1.23.0
+scikit-learn>=1.0.2
+matplotlib>=3.5.0
+opencv-python>=4.6.0 
